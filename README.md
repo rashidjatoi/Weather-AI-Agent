@@ -52,11 +52,3 @@ To connect to a real weather API:
 - Replace the `get_temperature` function in `main.py` with API calls (e.g., OpenWeatherMap, WeatherAPI)
 - Update the tool schema if needed
 
-## License
-MIT License
-
-## Author
-Your Name
-
----
-For questions or contributions, please open an issue or pull request.
